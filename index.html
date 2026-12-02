@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    />
+    <title>チャットアプリ</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>チャットアプリ</h1>
+
+        <label for="username">ユーザー名</label>
+        <input
+            type="text"
+            id="username"
+            placeholder="ユーザー名を入力"
+            maxlength="30"
+       />
+
+        <div id="messages"></div>
+
+        <div class="input-area">
+            <input
+                type="text"
+                id="message"
+                placeholder="メッセージを入力"
+                maxlength="500"
+            />
+            <button id="sendButton">送信</button>
+        </div>
+
+        <div id="status"></div>
+
+    </div>
+
+</body>
+</html>
